@@ -184,5 +184,14 @@ a{
 /* footer */
 .footer-logo{
     display: flex;
+    justify-content: space-between;
+}
+.footer-logos{
+    display: flex;
+    gap: 30px;
+}
+.footer-logos p{
+    color: white;
+    padding-top: 15px;
 }
 /* footer */
