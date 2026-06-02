@@ -43,7 +43,7 @@ a{
     color: white;
 }
 .menu ul a:hover {
-    color: black;
+    color: #FFC178;
     transition: linear 0.3s;
 }
 .content-top{
@@ -193,5 +193,44 @@ a{
 .footer-logos p{
     color: white;
     padding-top: 15px;
+}
+.footm{
+    padding-top: 100px;
+    justify-content: space-between;
+    display: flex;
+}
+.footl h2{
+    font-size: 36px;
+    font-weight: 700;
+    width:407px;
+    color:white;
+}
+.footr{
+    display: flex;
+    justify-content: space-between;
+}
+.footr ul{
+    color: white;
+    font-size: 18px;
+}
+.fst{
+    color: #FFC178;
+    font-size: 20px;
+}
+.footcons{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+.consl{
+    display: flex;
+    gap: 30px;
+}
+.consr{
+    color: white;
+}
+.footlast{
+    text-align: center;
+    padding-top: 50px;
 }
 /* footer */
